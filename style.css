@@ -1,0 +1,29 @@
+#titolo1 {
+    text-align:center;
+    color: rgba(253, 166, 116, 0.747);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;}
+body{
+  background-color: rgb(101, 104, 107);
+}
+#ima{
+    width: 500px;
+    height: auto;
+}
+h3{
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+#ina{
+    width: 350px;
+    height: auto;
+}
+#iba{
+    width: 470px;
+    height: auto;
+}
+
+
+h4{
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
